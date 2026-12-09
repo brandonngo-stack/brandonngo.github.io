@@ -129,6 +129,15 @@ img {
     background-color: var(--primary);
 }
 
+.about-links .button {
+    display: block;
+    margin: 0 auto;
+}
+
+.about-links .button + .button {
+    margin-top: .5em;
+}
+
 @media (hover: hover) {
     .button:hover {
         background-color: var(--buttonHover);
